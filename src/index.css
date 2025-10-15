@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Ensure full height layout and remove default spacing */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
